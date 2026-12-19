@@ -45,21 +45,21 @@
   },
   "devDependencies": {
     "@babel/core": "7.29.17",
-    "@babel/plugin-transform-runtime": "7.29.17",
+    "@babel/plugin-transform-runtime": "7.29.18",
     "@babel/preset-env": "7.29.17",
     "@babel/preset-react": "7.29.17",
     "@eslint/js": "9.39.5",
-    "addons-linter": "10.17.0",
+    "addons-linter": "10.18.0",
     "babel-loader": "10.1.1",
     "eslint": "9.39.5",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-react": "7.37.5",
     "globals": "17.15.0",
     "prettier": "3.10.2",
     "rimraf": "6.1.4",
     "terser-webpack-plugin": "5.6.1",
     "webpack": "5.113.0",
-    "webpack-cli": "7.3.1"
+    "webpack-cli": "7.3.3"
   },
   "dependencies": {
     "@babel/runtime": "7.29.17",
